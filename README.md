@@ -1,0 +1,1 @@
+# fuwaoto-open
